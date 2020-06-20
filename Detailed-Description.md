@@ -33,7 +33,7 @@ To see whether it is a portmanteau word,
 
 	boolean isPortmanteau()
 
-To see whether it has vowel harmony,
+To see whether it obeys vowel harmony,
 
 	notObeysVowelHarmonyDuringAgglutination
 
