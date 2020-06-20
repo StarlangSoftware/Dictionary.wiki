@@ -29,7 +29,7 @@ To see whether it is an adjective,
 
 	boolean isAdjective()
 
-To see whether it is a noun,
+To see whether it is a portmanteau word,
 
 	boolean isPortmanteau()
 
