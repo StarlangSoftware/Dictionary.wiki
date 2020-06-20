@@ -36,12 +36,12 @@ To see whether it has vowel harmony,
 
 	notObeysVowelHarmonyDuringAgglutination
 
-To see whether it softens when it get affixes,
+And, to see whether it softens when it get affixes, the following is used.
 
 	boolean rootSoftenDuringSuffixation()
 
 ## SyllableList
 
-And to syllabify the word, SyllableList class is used.
+To syllabify the word, SyllableList class is used.
 
 	SyllableList(String word)
