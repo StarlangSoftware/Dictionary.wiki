@@ -15,6 +15,7 @@ To load the domain specific dictionary and the misspelled words dictionary,
 	TxtDictionary(String fileName, WordComparator comparator, String misspelledFileName)
 
 And to see if the dictionary involves a specific word, Word getWord is used.
+
 	Word getWord(String name)
 
 ## TxtWord
